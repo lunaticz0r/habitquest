@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HabitQuest</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <h1>HabitQuest</h1>
+      <p>Build habits, earn rewards, grow your hero.</p>
+    </header>
+
+    <main id="main-content" class="content-area">
+      <section id="tasks-view" class="tab-view active">
+        <h2>Tasks</h2>
+        <p>Task list will appear here.</p>
+      </section>
+
+      <section id="character-view" class="tab-view">
+        <h2>Character</h2>
+        <p>Your hero lives here.</p>
+      </section>
+
+      <section id="shop-view" class="tab-view">
+        <h2>Shop</h2>
+        <p>Unlock outfits, hairstyles, and phrases.</p>
+      </section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Main navigation">
+      <button class="nav-button active" data-target="tasks-view">Tasks</button>
+      <button class="nav-button" data-target="character-view">Character</button>
+      <button class="nav-button" data-target="shop-view">Shop</button>
+    </nav>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
